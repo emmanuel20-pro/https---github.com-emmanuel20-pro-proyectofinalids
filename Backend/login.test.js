@@ -1,59 +1,67 @@
 const request = require("supertest");
-const mongoose = require("mongoose");
 const app = require("./server");
 
 describe("API Tests", () => {
 
-  // 1️⃣ Login incorrecto
+  // LOGIN INCORRECTO
   test("Login incorrecto", async () => {
-
     const res = await request(app)
       .post("/admin/login")
       .send({
-        email: "noexiste@test.com",
-        password: "wrongpassword"
+        username: "admin",
+        password: "incorrecto"
       });
 
     expect(res.statusCode).toBe(401);
-
   });
 
 
-  //  Health check
+  // HEALTH
   test("Health endpoint funciona", async () => {
-
-    const res = await request(app)
-      .get("/health");
+    const res = await request(app).get("/health");
 
     expect(res.statusCode).toBe(200);
-
+    expect(res.body.status).toBe("OK");
   });
 
 
-  // 3️⃣ Health detallado
+  // HEALTH DETALLADO
   test("Health detailed endpoint funciona", async () => {
-
-    const res = await request(app)
-      .get("/health/detailed");
+    const res = await request(app).get("/health/detailed");
 
     expect(res.statusCode).toBe(200);
-
   });
 
 
-  // 4️⃣ Ruta protegida sin token
+  // COURSES SIN TOKEN
   test("Acceso a cursos sin token debe fallar", async () => {
-
-    const res = await request(app)
-      .get("/api/courses");
+    const res = await request(app).get("/api/courses");
 
     expect(res.statusCode).toBe(401);
-
   });
 
-});
+
+  // STUDENTS SIN TOKEN
+  test("Acceso a students sin token debe fallar", async () => {
+    const res = await request(app).get("/api/students");
+
+    expect(res.statusCode).toBe(401);
+  });
 
 
-afterAll(async () => {
-  await mongoose.connection.close();
+  // DASHBOARD SIN TOKEN
+  test("Acceso a dashboard sin token debe fallar", async () => {
+    const res = await request(app).get("/api/dashboard/stats");
+
+    expect(res.statusCode).toBe(401);
+  });
+
+
+  // BUSCAR ESTUDIANTES SIN TOKEN
+  test("Buscar estudiantes sin token debe fallar", async () => {
+    const res = await request(app).get("/api/students/search?q=test");
+
+    expect(res.statusCode).toBe(401);
+  });
+
 });

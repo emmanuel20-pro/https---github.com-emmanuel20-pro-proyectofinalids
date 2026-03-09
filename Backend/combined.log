@@ -1677,3 +1677,50 @@
 {"level":"info","message":{"body":{"email":"admin@test.com","password":"123456"},"duration":"196ms","method":"POST","params":{},"path":"/admin/login","query":{},"status":200},"timestamp":"2026-03-09T00:08:57.757Z"}
 {"level":"info","message":{"body":{"email":"admin@test.com","password":"123456"},"duration":"104ms","method":"POST","params":{},"path":"/admin/login","query":{},"status":200},"timestamp":"2026-03-09T00:09:40.470Z"}
 {"level":"info","message":{"body":{"email":"admin@test.com","password":"123456"},"duration":"104ms","method":"POST","params":{},"path":"/admin/login","query":{},"status":200},"timestamp":"2026-03-09T00:11:16.292Z"}
+{"level":"info","message":{"body":{"email":"noexiste@test.com","password":"wrongpassword"},"duration":"40ms","method":"POST","params":{},"path":"/admin/login","query":{},"status":401},"timestamp":"2026-03-09T02:02:17.657Z"}
+{"level":"info","message":{"duration":"1ms","method":"GET","params":{},"path":"/health","query":{},"status":200},"timestamp":"2026-03-09T02:02:17.682Z"}
+{"level":"info","message":{"duration":"2ms","method":"GET","params":{},"path":"/health/detailed","query":{},"status":200},"timestamp":"2026-03-09T02:02:17.691Z"}
+{"level":"info","message":{"duration":"1ms","method":"GET","params":{},"path":"/api/courses","query":{},"status":401},"timestamp":"2026-03-09T02:02:17.699Z"}
+{"level":"info","message":{"body":{"email":"noexiste@test.com","password":"wrongpassword"},"duration":"33ms","method":"POST","params":{},"path":"/admin/login","query":{},"status":401},"timestamp":"2026-03-09T02:04:38.459Z"}
+{"level":"info","message":{"duration":"1ms","method":"GET","params":{},"path":"/health","query":{},"status":200},"timestamp":"2026-03-09T02:04:38.474Z"}
+{"level":"info","message":{"duration":"1ms","method":"GET","params":{},"path":"/health/detailed","query":{},"status":200},"timestamp":"2026-03-09T02:04:38.481Z"}
+{"level":"info","message":{"duration":"1ms","method":"GET","params":{},"path":"/api/courses","query":{},"status":401},"timestamp":"2026-03-09T02:04:38.488Z"}
+{"level":"info","message":{"body":{"email":"admin@test.com","password":"123456"},"duration":"135ms","method":"POST","params":{},"path":"/admin/login","query":{},"status":200},"timestamp":"2026-03-09T02:05:57.166Z"}
+{"level":"info","message":"Retrieved 0 courses successfully","timestamp":"2026-03-09T02:05:57.294Z"}
+{"level":"info","message":{"duration":"11ms","method":"GET","params":{},"path":"/api/courses","query":{},"status":304},"timestamp":"2026-03-09T02:05:57.296Z"}
+{"level":"info","message":"Retrieved 0 courses successfully","timestamp":"2026-03-09T02:05:57.322Z"}
+{"level":"info","message":{"duration":"5ms","method":"GET","params":{},"path":"/api/courses","query":{},"status":304},"timestamp":"2026-03-09T02:05:57.324Z"}
+{"courseId":"69ae2b7a9ce2919167063f9a","level":"info","message":"New course created:","name":"Base de datos","timestamp":"2026-03-09T02:07:54.441Z"}
+{"level":"info","message":{"body":{"description":"Aprenderas a crear, diseñar y gestionar bases de datos relacionales desde cero","duration":3,"name":"Base de datos","status":"active"},"duration":"37ms","method":"POST","params":{},"path":"/api/courses","query":{},"status":201},"timestamp":"2026-03-09T02:07:54.444Z"}
+{"level":"info","message":"Retrieved 1 courses successfully","timestamp":"2026-03-09T02:07:54.454Z"}
+{"level":"info","message":{"duration":"6ms","method":"GET","params":{},"path":"/api/courses","query":{},"status":200},"timestamp":"2026-03-09T02:07:54.456Z"}
+{"activeCourses":1,"activeStudents":0,"courseCounts":[],"graduates":0,"level":"info","message":"Dashboard statistics retrieved successfully:","successRate":0,"timestamp":"2026-03-09T02:07:54.566Z","totalCourses":1,"totalStudents":0}
+{"level":"info","message":{"duration":"99ms","method":"GET","params":{},"path":"/api/dashboard/stats","query":{},"status":200},"timestamp":"2026-03-09T02:07:54.568Z"}
+{"courseId":"69ae2bb89ce2919167063fa3","level":"info","message":"New course created:","name":"Ciencia de datos","timestamp":"2026-03-09T02:08:56.069Z"}
+{"level":"info","message":{"body":{"description":"Aprenderas a Extraer conocimiento valioso a partir de grandes volumenes de informacion,","duration":2,"name":"Ciencia de datos","status":"active"},"duration":"5ms","method":"POST","params":{},"path":"/api/courses","query":{},"status":201},"timestamp":"2026-03-09T02:08:56.071Z"}
+{"level":"info","message":"Retrieved 2 courses successfully","timestamp":"2026-03-09T02:08:56.082Z"}
+{"level":"info","message":{"duration":"5ms","method":"GET","params":{},"path":"/api/courses","query":{},"status":200},"timestamp":"2026-03-09T02:08:56.084Z"}
+{"activeCourses":2,"activeStudents":0,"courseCounts":[],"graduates":0,"level":"info","message":"Dashboard statistics retrieved successfully:","successRate":0,"timestamp":"2026-03-09T02:08:56.103Z","totalCourses":2,"totalStudents":0}
+{"level":"info","message":{"duration":"14ms","method":"GET","params":{},"path":"/api/dashboard/stats","query":{},"status":200},"timestamp":"2026-03-09T02:08:56.105Z"}
+{"activeCourses":2,"activeStudents":0,"courseCounts":[],"graduates":0,"level":"info","message":"Dashboard statistics retrieved successfully:","successRate":0,"timestamp":"2026-03-09T02:08:58.332Z","totalCourses":2,"totalStudents":0}
+{"level":"info","message":{"duration":"15ms","method":"GET","params":{},"path":"/api/dashboard/stats","query":{},"status":304},"timestamp":"2026-03-09T02:08:58.334Z"}
+{"level":"info","message":"Retrieved 0 students successfully","timestamp":"2026-03-09T02:08:58.361Z"}
+{"level":"info","message":{"duration":"43ms","method":"GET","params":{},"path":"/api/students","query":{},"status":304},"timestamp":"2026-03-09T02:08:58.363Z"}
+{"course":"69ae2b7a9ce2919167063f9a","level":"info","message":"New student created:","name":"Emmanuel Hiram Martinez Sanchez","studentId":"69ae2be89ce2919167063fb3","timestamp":"2026-03-09T02:09:44.263Z"}
+{"level":"info","message":{"body":{"course":"69ae2b7a9ce2919167063f9a","email":"emmanuelhiram7@gmail.com","enrollmentDate":"2006-05-25","name":"Emmanuel Hiram Martinez Sanchez","status":"active"},"duration":"5ms","method":"POST","params":{},"path":"/api/students","query":{},"status":201},"timestamp":"2026-03-09T02:09:44.264Z"}
+{"level":"info","message":"Retrieved 1 students successfully","timestamp":"2026-03-09T02:09:44.270Z"}
+{"level":"info","message":{"duration":"4ms","method":"GET","params":{},"path":"/api/students","query":{},"status":200},"timestamp":"2026-03-09T02:09:44.272Z"}
+{"activeCourses":2,"activeStudents":1,"courseCounts":[{"_id":"69ae2b7a9ce2919167063f9a","count":1}],"graduates":0,"level":"info","message":"Dashboard statistics retrieved successfully:","successRate":0,"timestamp":"2026-03-09T02:09:44.318Z","totalCourses":2,"totalStudents":1}
+{"level":"info","message":{"duration":"17ms","method":"GET","params":{},"path":"/api/dashboard/stats","query":{},"status":200},"timestamp":"2026-03-09T02:09:44.320Z"}
+{"level":"info","message":"Retrieved 1 students successfully","timestamp":"2026-03-09T02:09:46.039Z"}
+{"level":"info","message":{"duration":"6ms","method":"GET","params":{},"path":"/api/students","query":{},"status":304},"timestamp":"2026-03-09T02:09:46.041Z"}
+{"activeCourses":2,"activeStudents":1,"courseCounts":[{"_id":"69ae2b7a9ce2919167063f9a","count":1}],"graduates":0,"level":"info","message":"Dashboard statistics retrieved successfully:","successRate":0,"timestamp":"2026-03-09T02:09:46.053Z","totalCourses":2,"totalStudents":1}
+{"level":"info","message":{"duration":"17ms","method":"GET","params":{},"path":"/api/dashboard/stats","query":{},"status":304},"timestamp":"2026-03-09T02:09:46.054Z"}
+{"level":"info","message":{"body":{"email":"admin@test.com","password":"123456"},"duration":"73ms","method":"POST","params":{},"path":"/admin/login","query":{},"status":200},"timestamp":"2026-03-09T02:10:38.998Z"}
+{"level":"info","message":"Retrieved 2 courses successfully","timestamp":"2026-03-09T02:10:39.081Z"}
+{"level":"info","message":{"duration":"3ms","method":"GET","params":{},"path":"/api/courses","query":{},"status":304},"timestamp":"2026-03-09T02:10:39.082Z"}
+{"level":"info","message":"Retrieved 1 students successfully","timestamp":"2026-03-09T02:10:39.108Z"}
+{"level":"info","message":{"duration":"3ms","method":"GET","params":{},"path":"/api/students","query":{},"status":304},"timestamp":"2026-03-09T02:10:39.109Z"}
+{"activeCourses":2,"activeStudents":1,"courseCounts":[{"_id":"69ae2b7a9ce2919167063f9a","count":1}],"graduates":0,"level":"info","message":"Dashboard statistics retrieved successfully:","successRate":0,"timestamp":"2026-03-09T02:10:39.139Z","totalCourses":2,"totalStudents":1}
+{"level":"info","message":{"duration":"28ms","method":"GET","params":{},"path":"/api/dashboard/stats","query":{},"status":304},"timestamp":"2026-03-09T02:10:39.140Z"}
+{"level":"info","message":{"duration":"8ms","method":"GET","params":{"id":"69ae2be89ce2919167063fb3"},"path":"/api/students/69ae2be89ce2919167063fb3","query":{},"status":200},"timestamp":"2026-03-09T02:10:47.723Z"}
